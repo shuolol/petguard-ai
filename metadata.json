@@ -1,0 +1,9 @@
+{
+  "name": "PetGuard AI",
+  "description": "AI-powered veterinary triage and pet health monitoring application.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
